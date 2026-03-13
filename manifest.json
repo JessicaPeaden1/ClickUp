@@ -1,0 +1,13 @@
+{
+  "name": "Claude Doc Widget",
+  "description": "Embed a Claude artifact document onto your Miro board with one click.",
+  "version": "1.0.0",
+  "redirectUris": [],
+  "sdkVersion": "SDK_V2",
+  "sdkUri": "https://miro.com/app/static/sdk/v2/miro.js",
+  "appUrl": "index.html",
+  "permissions": [
+    "boards:read",
+    "boards:write"
+  ]
+}
